@@ -1,0 +1,9 @@
+/in/models/weights/edgenext_base_usi.pth
+/in/models/weights/edgenext_xx_small_bn_hs.pth
+/src/models/bb/yolov13/YOLOv13/
+/src/models/bb/mobile_clip/weights/mobileclip2_s0.pt
+/src/models/bb/mobile_clip/weights/mobileclip2_s4.pt
+/src/models/bb/mobile_clip/weights/mobileclip_s0.pt
+/src/models/bb/mobile_clip/weights/
+/in/models/weights/
+

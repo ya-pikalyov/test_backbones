@@ -1,0 +1,11 @@
+InputValuesInfo.num_channels = 3
+InputValuesInfo.height_train = 384
+InputValuesInfo.width_train = 384
+InputValuesInfo.height_test = 384
+InputValuesInfo.width_test = 384
+InputValuesInfo.is_imagenet_bb = True
+InputValuesInfo.fill_crop = True
+InputValuesInfo.mean_val_ucmerced = [0.4834, 0.4901, 0.4502]
+InputValuesInfo.std_val_ucmerced = [0.2140, 0.1977, 0.1918]
+InputValuesInfo.ds_name = 'ucmerced'
+InputValuesInfo.use_aug = True
